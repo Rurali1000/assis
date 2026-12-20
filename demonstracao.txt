@@ -1,0 +1,59 @@
+﻿Vamos conferir uma divisa com o Assis.
+
+Neste exemplo fictício, dois imóveis ocupam a mesma faixa no mapa.
+
+No celular, dê um nome ao marco e fique parado.
+
+Observe a melhor precisão estimada. Ela pode mudar a cada leitura.
+
+Aqui a melhor estimativa foi de dois metros. Salve a leitura.
+
+Repita no mesmo ponto. Árvores e obstáculos podem interferir.
+
+Depois de percorrer a cerca, toque em Exportar todos os pontos.
+
+Salve o arquivo e leve uma cópia ao computador.
+
+No Assis Técnico, abra a ficha e escolha quem atende.
+
+Registre apenas o necessário. Nunca peça a senha do produtor.
+
+Em Importar, indique que vai corrigir um cadastro existente.
+
+Selecione os mapas e o arquivo recebido do produtor.
+
+Confira qual desenho representa o imóvel atendido.
+
+Revise os mapas selecionados e clique em Comparar as áreas.
+
+O amarelo mostra onde os desenhos coincidem.
+
+Aqui, a faixa ocupa metade do imóvel verde. Vale investigar.
+
+Em Evidências, descreva o trecho da cerca que precisa de conferência.
+
+Indique quais marcos foram observados e a fonte de cada medida.
+
+No Ajustamento, confira as direções e distâncias lidas da escritura.
+
+Veja se o último trecho volta ao ponto inicial.
+
+No Plano de atendimento, escolha simular a mesma divisa nos dois imóveis.
+
+Neste teste, vamos usar o limite atual do vizinho.
+
+Agora os mapas só se tocam na linha vermelha.
+
+A área verde caiu pela metade. Confira os marcos antes de aceitar.
+
+Baixe o relatório e confira a diferença em cada imóvel.
+
+Aqui faltam os outros vizinhos. Ainda não sabemos o impacto sobre eles.
+
+Baixe os dois arquivos e abra cada um no Google Earth.
+
+Compare a divisa proposta com os marcos visíveis nas imagens.
+
+Registre as dúvidas e salve o atendimento antes de fechar.
+
+Se os marcos divergirem, procure apoio técnico. O cadastro segue intacto.

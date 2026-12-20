@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Conheça o Assis. Registre marcos sem internet e compare as divisas do Cadastro Ambiental Rural com seus vizinhos antes de retificar.">
+<meta name="theme-color" content="#fbf9ef">
+<title>Assis • Do campo ao mapa do CAR</title>
+<link rel="icon" href="assis.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+<script defer src="site.js"></script>
+</head>
+<body id="inicio">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="wrap bar">
+<a class="brand" href="#inicio"><img src="assis.svg" width="43" height="43" alt="">Assis</a>
+<nav aria-label="Navegação principal"><a href="#como">Como funciona</a><a href="#exemplo">Simulação</a><a href="#duvidas">Dúvidas</a></nav>
+<a class="btn top" href="demonstracao.mp4" data-video="demo"><span class="play"></span>Ver demonstração</a>
+</div></header>
+<main id="conteudo">
+<section class="hero">
+<div class="wrap"><div class="intro">
+<div class="label"><i></i>Cadastro Ambiental Rural</div>
+<h1>Do campo ao mapa,<br><em>divisa por divisa.</em></h1>
+<p>Com o Assis, você registra os marcos da sua terra e compara os desenhos com os vizinhos antes de corrigir o CAR.</p>
+<div class="actions"><a class="btn" href="apresentacao.mp4" data-video="pitch"><span class="play"></span>Conheça o Assis <small>2:35</small></a><a class="more" href="#exemplo">Simule uma divisa <span aria-hidden="true">↓</span></a></div>
+</div></div>
+<div class="art"><img src="paisagem.svg" alt="Ilustração de uma fazenda com quatro marcos ligados por uma linha amarela junto à cerca."></div>
+</section>
+<section id="como" class="wrap pad">
+<div class="label"><i></i>Como funciona</div>
+<h2>O produtor conhece a terra. <br>O técnico ajuda a conferir o mapa.</h2>
+<div class="columns">
+<article><svg viewBox="0 0 50 50" aria-hidden="true"><rect x="10" y="4" width="26" height="42" rx="5"/><path d="M20 40h6M23 33c-4-5-8-9-8-14a8 8 0 0 1 16 0c0 5-4 9-8 14Z"/><circle cx="23" cy="19" r="2.5"/></svg>
+<h3>Registre os marcos</h3><p>No <strong>Assis Campo</strong>, percorra a cerca com o celular Android. Salve pontos, linhas e áreas de uso da propriedade, mesmo sem internet. Leve tudo ao atendimento em um arquivo.</p></article>
+<article><svg viewBox="0 0 50 50" aria-hidden="true"><rect x="3" y="6" width="44" height="30" rx="4"/><path d="M25 36v7m-10 1h20M11 16l11-3 13 6-5 10-17-2Z"/><path d="M22 13l-2 15"/></svg>
+<h3>Compare os desenhos</h3><p>No <strong>Assis Técnico</strong>, a extensão do navegador orienta a comparação das coletas com o CAR, as imagens de satélite e a escritura. O técnico pode consultar os mapas dos vizinhos pela internet.</p></article>
+<article><svg viewBox="0 0 50 50" aria-hidden="true"><path d="M24 8L4 15v27l20-7 22 7V15Z"/><path d="M24 12v18" stroke-dasharray="3 5"/><circle cx="24" cy="8" r="3"/><circle cx="24" cy="35" r="3"/></svg>
+<h3>Converse com o vizinho</h3><p>Teste uma <strong>divisa compartilhada</strong> e veja o que muda em cada área. Você pode enviar ao vizinho um arquivo para abrir no Google Earth e comparar a proposta com cercas, estradas e córregos.</p></article>
+</div>
+</section>
+<section id="exemplo" class="dark"><div class="wrap pad split">
+<div><div class="label"><i></i>Simulação • Exemplo fictício</div><h2>A faixa sumiu.<br>E a área?</h2>
+<p>O mapa verde e o do vizinho ocupam a mesma faixa de terra. O que acontece se você aceitar o limite atual do vizinho?</p>
+<p>Alterne entre os desenhos e confira as medidas.</p>
+<a class="btn light" href="demonstracao.mp4" data-video="demo"><span class="play"></span>Ver demonstração <small>2:41</small></a></div>
+<figure>
+<div class="switch" role="group" aria-label="Cenário no mapa"><button aria-pressed="true" id="antes">Antes</button><button aria-pressed="false" id="depois">Depois</button></div>
+<svg class="map" viewBox="0 0 420 188" role="img" aria-labelledby="estado">
+<defs><pattern id="traco" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10L10 0" stroke="#916727" stroke-width="1.4"/></pattern></defs>
+<path fill="#a6d2ba" stroke="#175342" stroke-width="2" d="M18 26h128v136H18Z"/>
+<path fill="#f6dcc4" stroke="#964620" stroke-width="2" stroke-dasharray="6 3" d="M146 26h256v136H146Z"/>
+<g class="overlap"><rect x="146" y="26" width="128" height="136" fill="#ffce59"/><rect x="146" y="26" width="128" height="136" fill="url(#traco)"/><path d="M274 26v136" stroke="#175342" stroke-width="2"/><rect x="154" y="79" width="112" height="30" rx="5" fill="#fff2c6"/><text x="210" y="99">Em comum</text></g>
+<path class="line" d="M146 26v136" stroke="#ab3917" stroke-width="4"/>
+<text x="82" y="99">Seu imóvel</text><text x="338" y="99">Vizinho</text></svg>
+<figcaption aria-live="polite" aria-atomic="true"><div class="numbers"><div>Seu imóvel<strong id="ha">2,41 ha</strong></div><div>Vizinho<strong>2,41 ha</strong></div><div>Em comum<strong id="comum">1,20 ha</strong></div></div>
+<p id="estado">A faixa amarela ocupa cerca de metade do seu imóvel no mapa. As áreas estão arredondadas.</p></figcaption>
+</figure></div></section>
+<section class="wrap pad split faq" id="duvidas">
+<div><div class="label"><i></i>Dúvidas frequentes</div><h2>Antes de ir<br> a campo</h2><p>O Assis está em fase de avaliação. A demonstração usa dados fictícios.</p></div>
+<div>
+<details><summary>Preciso de internet na propriedade?</summary><p>Não. Com o Assis Campo já instalado, você pode registrar e salvar os marcos sem sinal de internet. A consulta aos mapas públicos e o envio pela internet precisam de conexão.</p></details>
+<details><summary>O celular determina a divisa exata?</summary><p>As coordenadas são aproximadas. Árvores, morros e construções podem interferir. Repita as leituras no mesmo marco e leve as divergências a um profissional habilitado.</p></details>
+<details><summary>O Assis altera o meu CAR?</summary><p>Não. Os desenhos originais são preservados. A simulação ajuda a comparar alternativas e não formaliza um acordo. A retificação é feita no canal oficial. Nunca entregue sua senha gov.br a outra pessoa.</p></details>
+<details><summary>Já posso instalar o Assis?</summary><p>O protótipo está em avaliação e ainda não há instalador público. O Assis Campo funciona no Android. O Assis Técnico combina uma extensão do Chrome e um serviço local para Windows, sem exigir Docker.</p></details>
+<details><summary>Onde posso ler o conteúdo dos vídeos?</summary><p>Leia a <a href="apresentacao.txt">apresentação</a> ou a <a href="demonstracao.txt">demonstração passo a passo</a>. Os dois vídeos têm legendas na imagem e trilha instrumental.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#inicio"><img src="assis.svg" width="37" height="37" alt="">Assis</a><p>Projeto independente de apoio à retificação do CAR.<br>Código próprio sob licença Apache 2.0.</p><a href="#inicio">Voltar ao topo ↑</a></div></footer>
+<dialog aria-labelledby="titulo"><div class="dialog-head"><h2 id="titulo"></h2><button aria-label="Fechar vídeo">×</button></div><video controls playsinline preload="none"></video><a class="trans">Ler transcrição</a></dialog>
+</body></html>
