@@ -22,10 +22,10 @@
 <div>
 <div class="label"><i></i>InovaCAR · Desafio 1</div>
 <h1>Como construímos <em>o&nbsp;Assis</em></h1>
-<p>O produtor conhece a cerca. O técnico precisa desenhar essa mesma linha no mapa. Mas como o produtor pode indicar o local para o técnico. Um procedimento comum é mostrar nas imagens de satélite, porém essas imagens são como um grande mosaico, uma colcha de retalhos ou um grande quebra cabeça, que precisaria ser perfeitamente montados. A verdade é que as peças desses quebra cabeças, muitas vezes não encaixam perfeitamente e uma rotação de um grau, que pode parecer pouco, causa a indicação incorreta, em alguns metros, das coordenadas dos marcos da propriedade rural.</p>
-<p>Se em um ano o Seu Raimundo faz o CAR com base nas imagens de satélite atuais e no ano seguinte o vizinho faz o CAR com base nas imagens de satélite atualizadas, se houver rotação nas imagens, ainda que o mesmo técnico faça os dois cadastros usando a mesma técnica, certamente haverá sobreposição, ou um vão, ou uma sobreposição de um lado e um vão do outro.</p>
-<p>O Assis guia o produtor rural na coleta das coordenadas no campo e o técnico na importação dos dados e identificação dos limites da propriedade, que é um passo fundamental para uma boa retificação.</p>
-<p>Ao sugerir os vértices considerando as coordenadas do Assis Campo, as coordenadas das imagens de satélite e as distâncias e azimutes da escritura, o Assis minimiza ao máximo os erros. Embora o cálculo para determinação desses vértices sejam complexos, o produtor rural e o técnico não precisam se preocupar com isso, mas apenas validar o perímetro, facilmente visualizado nas imagens com boa resolução. É possível aceitar a divisa do CAR de um ou vários vizinhos, sempre respeitando o perímetro da escritura. Agora é possível comparar alternativas, conferir as medidas e verificar os efeitos sobre os vizinhos e também é fácil compartilhar uma divisa com o vizinho.</p>
+<p>Seu Raimundo e o vizinho podem apontar a mesma cerca em imagens de anos diferentes. Se as imagens estiverem deslocadas ou giradas uma em relação à outra, os desenhos podem se sobrepor ou deixar um vão. Isso pode acontecer até quando o mesmo técnico faz os dois cadastros.</p>
+<p>Por isso, o Assis guia o produtor na coleta dos marcos. O técnico compara os pontos com as imagens e as medidas da escritura. Pode testar a divisa de um ou mais vizinhos e compartilhar o resultado antes da retificação.</p>
+<p>Um teste revelou o problema. Ao aceitar uma única divisa, o protótipo sugeriu <strong>4,0857 ha</strong> para uma propriedade cuja escritura indicava <strong>4 ha</strong>. O cálculo estendia um lado e alterava a forma do imóvel.</p>
+<p>Separamos o recorte do mapa do reposicionamento da escritura. Agora é possível comparar alternativas, conferir as medidas e verificar os efeitos sobre os vizinhos.</p>
 <a class="more" href="#testes">Ver o que os testes mudaram <span aria-hidden="true">↓</span></a>
 </div>
 <div class="ensaio">
@@ -73,7 +73,7 @@
 <article><span>02 &nbsp; / &nbsp; Atendimento</span><h3>Conferência no Chrome</h3><p>A extensão reúne a ficha, a leitura de escrituras digitalizadas e os mapas. Por solicitação do usuário, o serviço local consulta os perímetros públicos via WFS. Incluir vizinhos próximos ajuda a detectar novos conflitos.</p></article>
 <article><span>03 &nbsp; / &nbsp; Geometria</span><h3>Uma linha para os dois</h3><p>Python, NumPy e PostGIS apoiam o ajuste por mínimos quadrados e a comparação das áreas. Os vizinhos podem abrir a proposta comum em KML no Google Earth. Cada pessoa decide o que compartilhar.</p></article>
 </div>
-<div class="actions"><a class="btn" href="demonstracao.mp4"><span class="play"></span>Ver o protótipo · 1min24s</a><a href="demonstracao.txt">Ler a demonstração</a><a href="index.html#exemplo">Simular uma divisa compartilhada</a></div>
+<div class="actions"><a class="btn" href="demonstracao.mp4"><span class="play"></span>Ver o protótipo · 2min59s</a><a href="demonstracao.txt">Ler a demonstração</a><a href="index.html#exemplo">Simular uma divisa compartilhada</a></div>
 </div></section>
 <section class="wrap bloco historico" id="testes">
 <div><div class="label"><i></i>7 a 23 de dezembro de 2026</div>

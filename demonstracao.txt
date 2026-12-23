@@ -1,39 +1,57 @@
-Assis · Da cerca ao mapa
+Assis · Da porteira ao mapa
 InovaCAR · Desafio 1
-Narração com voz sintetizada e autorizada. Exemplo fictício.
+Exemplo fictício. Narração sintética.
 
-00:00  Da cerca ao mapa
-Como resolver uma sobreposição no mapa do Cadastro Ambiental Rural? Vamos acompanhar o Seu Raimundo.
+00:00  Da porteira ao mapa
+Vamos conferir uma divisa com o Seu Raimundo? Pegue o celular! Hoje você vai acompanhar a coleta e ver como o técnico usa esses dados.
 
-00:06  Registre cada marco
-Na cerca, ele espera a precisão melhorar e salva o ponto. No mesmo marco, ele volta de manhã, ao meio-dia e à tarde.
+00:10  Comece pelo primeiro marco.
+No Assis Campo, abra um levantamento e dê um nome ao imóvel. Vá até o primeiro canto da cerca e comece a leitura.
 
-00:15  Leve os pontos juntos
-De volta à sede, ele exporta todos os pontos. E envia um único arquivo para a equipe técnica.
+00:20  Vale esperar um pouco.
+O número em metros mostra a precisão estimada. Quanto menor, melhor. Neste exemplo, a melhor leitura foi de dois metros.
 
-00:21  Abra o atendimento
-No computador, abrimos a ficha do imóvel. Com o recibo, buscamos também os mapas dos vizinhos.
+00:30  Salve a melhor leitura.
+Mesmo se o número subir, a melhor leitura continua ali. Toque em salvar, identifique o marco e siga até o próximo canto.
 
-00:28  Junte os dados do campo
-Vamos corrigir um cadastro existente. Aqui, incluímos as coletas do produtor.
+00:40  Volte ao mesmo ponto.
+Registre os cantos na ordem em que aparecem no caminho. Repita em outros horários até ter três coletas por marco.
 
-00:34  Compare as áreas
-Agora vamos comparar os dois desenhos. Veja o encontro das duas linhas no mapa.
+00:50  Guarde os detalhes.
+Achou uma porteira? Anote essa referência pra reconhecer o trecho depois. Se houver árvores perto do marco, registre também. Elas podem interferir na leitura.
 
-00:39  Onde está a diferença?
-A faixa amarela aparece nos dois cadastros. Neste exemplo, ela ocupa metade do imóvel verde.
+01:00  Tudo em um arquivo
+No fim do percurso, escolha exportar todos os pontos. Salve o arquivo no celular. Você pode enviar quando tiver internet.
 
-00:46  Localize o trecho
-Em Evidências, identificamos o trecho da cerca. Comparamos os marcos com imagens de três anos diferentes.
+01:10  Agora é a vez do técnico.
+No computador, abra a ficha de atendimento e indique quem preenche. Registre o nome do imóvel e confira o número do recibo.
 
-00:54  Confira a escritura
-Conferimos as medidas da escritura. O Assis usa os pontos observados para posicionar o perímetro.
+01:20  Busque os vizinhos.
+Com o recibo, escolha a distância de busca a partir da divisa. O Assis começa com vinte metros. Ajuste se precisar.
 
-01:01  Teste a linha do vizinho
-Vamos testar a linha do vizinho nos dois mapas. A sobreposição desaparece, mas o imóvel verde perde metade do tamanho.
+01:30  Reúna as coletas.
+Em Importar, indique que vai corrigir um cadastro existente. Abra o arquivo do produtor e confira os desenhos no mapa.
 
-01:09  Compartilhe a proposta
-O relatório mostra exatamente o que mudou. Agora, exportamos os dois mapas com a mesma linha.
+01:40  Compare os imóveis.
+Dê um nome a cada vizinho pra facilitar a identificação. Confira quais imóveis estão marcados e clique em comparar as áreas.
 
-01:16  Uma linha para os dois
-Os dois podem comparar a linha amarela com a cerca no terreno. Assim começa uma boa conversa sobre a divisa.
+01:49  Metade do imóvel verde
+Aqui, a faixa amarela ocupa metade do desenho verde. Vamos começar por essa divisa e descobrir o que acontece se ela mudar.
+
+02:00  Qual é o trecho?
+Em Evidências, descreva o trecho com palavras que o produtor reconheça. Por exemplo, da porteira até o canto da mata.
+
+02:10  Três anos. O mesmo marco.
+No Google Earth, procure o mesmo marco em três anos diferentes. Compare as posições com as coletas de campo antes de escolher a referência.
+
+02:19  Confira a escritura.
+Em Ajustamento, abra o documento. Se for digitalizado, use a leitura automática. Confira as medidas extraídas e veja se o percurso fecha.
+
+02:30  Teste antes de decidir.
+No plano de atendimento, vamos simular a mesma divisa nos dois imóveis. Escolha o vizinho, confira a linha e faça o teste.
+
+02:39  O que mudou? Antes e depois
+Nesse exemplo, a sobreposição sumiu, mas o imóvel verde perdeu metade da área. Baixe o relatório e os mapas pra conversar com o vizinho.
+
+02:50  A proposta na imagem
+Abra os arquivos no Google Earth. Veja a mesma linha em amarelo. Agora os dois podem conferir juntos onde passa a cerca!

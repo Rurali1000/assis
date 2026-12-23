@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Conheça o Assis. Registre marcos sem internet e compare as divisas do Cadastro Ambiental Rural com seus vizinhos antes de retificar.">
+<meta name="description" content="O Assis guia o produtor e o técnico na retificação do Cadastro Ambiental Rural. Colete marcos sem internet, compare mapas e simule uma divisa com o vizinho.">
 <meta name="theme-color" content="#fbf9ef">
-<title>Assis • Do campo ao mapa do CAR</title>
+<title>Assis • Seu assistente para retificar o CAR</title>
 <link rel="icon" href="assis.svg" type="image/svg+xml">
 <link rel="stylesheet" href="estilo.css">
 <script defer src="site.js"></script>
@@ -14,56 +14,74 @@
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header><div class="wrap bar">
 <a class="brand" href="#inicio"><img src="assis.svg" width="43" height="43" alt="">Assis</a>
-<nav aria-label="Navegação principal"><a href="#como">Como funciona</a><a href="#exemplo">Simulação</a><a href="#duvidas">Dúvidas</a><a href="desenvolvimento.html">Desenvolvimento</a></nav>
+<nav aria-label="Navegação principal"><a href="#exemplo">Simulação</a><a href="#como">Como funciona</a><a href="#duvidas">Dúvidas</a><a href="desenvolvimento.html">Desenvolvimento</a></nav>
 <a class="btn top" href="demonstracao.mp4" data-video="demo"><span class="play"></span>Ver demonstração</a>
 </div></header>
 <main id="conteudo">
 <section class="hero">
 <div class="wrap"><div class="intro">
 <div class="label"><i></i>Cadastro Ambiental Rural</div>
-<h1>Do campo ao mapa,<br><em>divisa por divisa.</em></h1>
-<p>Com o Assis, você registra os marcos da sua terra e compara os desenhos com os vizinhos antes de corrigir o CAR.</p>
-<div class="actions"><a class="btn" href="apresentacao.mp4" data-video="pitch"><span class="play"></span>Conheça o Assis <small>1:42</small></a><a class="more" href="#exemplo">Simule uma divisa <span aria-hidden="true">↓</span></a></div>
+<h1>Uma cerca só.<br><em>Dois mapas<br>diferentes?</em></h1>
+<p>Você e seu vizinho sabem onde passa a cerca. Mas, no CAR, a mesma faixa de terra aparece nos dois imóveis.</p>
+<p><strong>O Assis é seu <span class="word">assis</span>tente na retificação do CAR.</strong> Ele guia você na coleta dos marcos e o técnico na comparação dos mapas, antes de qualquer mudança.</p>
+<div class="actions"><a class="btn" href="#exemplo">Testar uma divisa <span aria-hidden="true">↓</span></a><a class="more" href="apresentacao.mp4" data-video="pitch"><span class="play"></span>Conheça o Assis · 2:59</a></div>
 </div></div>
-<div class="art"><img src="paisagem.svg" alt="Ilustração de uma fazenda com quatro marcos ligados por uma linha amarela junto à cerca."></div>
-</section>
-<section id="como" class="wrap pad">
-<div class="label"><i></i>Como funciona</div>
-<h2>O produtor conhece a terra. <br>O técnico ajuda a conferir o mapa.</h2>
-<div class="columns">
-<article><svg viewBox="0 0 50 50" aria-hidden="true"><rect x="10" y="4" width="26" height="42" rx="5"/><path d="M20 40h6M23 33c-4-5-8-9-8-14a8 8 0 0 1 16 0c0 5-4 9-8 14Z"/><circle cx="23" cy="19" r="2.5"/></svg>
-<h3>Registre os marcos</h3><p>No <strong>Assis Campo</strong>, percorra a cerca com o celular Android. Salve pontos, linhas e áreas de uso da propriedade, mesmo sem internet. Leve tudo ao atendimento em um arquivo.</p></article>
-<article><svg viewBox="0 0 50 50" aria-hidden="true"><rect x="3" y="6" width="44" height="30" rx="4"/><path d="M25 36v7m-10 1h20M11 16l11-3 13 6-5 10-17-2Z"/><path d="M22 13l-2 15"/></svg>
-<h3>Compare os desenhos</h3><p>No <strong>Assis Técnico</strong>, a extensão do navegador orienta a comparação das coletas com o CAR, as imagens de satélite e a escritura. O técnico pode consultar os mapas dos vizinhos pela internet.</p></article>
-<article><svg viewBox="0 0 50 50" aria-hidden="true"><path d="M24 8L4 15v27l20-7 22 7V15Z"/><path d="M24 12v18" stroke-dasharray="3 5"/><circle cx="24" cy="8" r="3"/><circle cx="24" cy="35" r="3"/></svg>
-<h3>Converse com o vizinho</h3><p>Teste uma <strong>divisa compartilhada</strong> e veja o que muda em cada área. Você pode enviar ao vizinho um arquivo para abrir no Google Earth e comparar a proposta com cercas, estradas e córregos.</p></article>
-</div>
+<div class="art"><img src="paisagem.svg" alt="Uma cerca entre duas propriedades, com os marcos ligados por uma linha amarela."></div>
 </section>
 <section id="exemplo" class="dark"><div class="wrap pad split">
-<div><div class="label"><i></i>Simulação • Exemplo fictício</div><h2>A faixa sumiu.<br>E a área?</h2>
-<p>O mapa verde e o do vizinho ocupam a mesma faixa de terra. O que acontece se você aceitar o limite atual do vizinho?</p>
-<p>Alterne entre os desenhos e confira as medidas.</p>
-<a class="btn light" href="demonstracao.mp4" data-video="demo"><span class="play"></span>Ver demonstração <small>1:24</small></a></div>
+<div><div class="label"><i></i>Experimente · Caso fictício</div>
+<h2>Se eu aceitar a divisa do vizinho, quanto sobra?</h2>
+<p>Seu Raimundo recebeu um aviso de sobreposição. Ele quer resolver logo, mas precisa saber qual parte do seu imóvel ficaria de fora.</p>
+<div class="tip"><strong>O Assis orienta</strong><p id="passo" aria-live="polite">Veja a faixa amarela. Agora escolha “Limite do vizinho” e confira a área que sobra no mapa.</p></div>
+<a class="more" href="#como">Ver como o Assis guia cada etapa <span aria-hidden="true">↓</span></a></div>
 <figure>
-<div class="switch" role="group" aria-label="Cenário no mapa"><button aria-pressed="true" id="antes">Antes</button><button aria-pressed="false" id="depois">Depois</button></div>
+<div class="switch" role="group" aria-label="Cenário no mapa"><button aria-pressed="true" id="antes">CAR atual</button><button aria-pressed="false" id="depois">Limite do vizinho</button><button aria-pressed="false" id="outra">Outra linha</button></div>
 <svg class="map" viewBox="0 0 420 188" role="img" aria-labelledby="estado">
 <defs><pattern id="traco" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10L10 0" stroke="#916727" stroke-width="1.4"/></pattern></defs>
-<path fill="#a6d2ba" stroke="#175342" stroke-width="2" d="M18 26h128v136H18Z"/>
-<path fill="#f6dcc4" stroke="#964620" stroke-width="2" stroke-dasharray="6 3" d="M146 26h256v136H146Z"/>
+<rect id="proprio" x="18" y="26" width="128" height="136" fill="#a6d2ba" stroke="#175342" stroke-width="2"/>
+<rect id="vizinho" x="146" y="26" width="256" height="136" fill="#f6dcc4" stroke="#964620" stroke-width="2" stroke-dasharray="6 3"/>
 <g class="overlap"><rect x="146" y="26" width="128" height="136" fill="#ffce59"/><rect x="146" y="26" width="128" height="136" fill="url(#traco)"/><path d="M274 26v136" stroke="#175342" stroke-width="2"/><rect x="154" y="79" width="112" height="30" rx="5" fill="#fff2c6"/><text x="210" y="99">Em comum</text></g>
-<path class="line" d="M146 26v136" stroke="#ab3917" stroke-width="4"/>
+<g class="line" stroke="#ab3917" stroke-width="4"><path d="M146 26v136"/><circle cx="146" cy="26" r="5" fill="white"/><circle cx="146" cy="162" r="5" fill="white"/></g>
 <text x="82" y="99">Seu imóvel</text><text x="338" y="99">Vizinho</text></svg>
-<figcaption aria-live="polite" aria-atomic="true"><div class="numbers"><div>Seu imóvel<strong id="ha">2,41 ha</strong></div><div>Vizinho<strong>2,41 ha</strong></div><div>Em comum<strong id="comum">1,20 ha</strong></div></div>
-<p id="estado">A faixa amarela ocupa cerca de metade do seu imóvel no mapa. As áreas estão arredondadas.</p></figcaption>
-</figure></div></section>
+<div id="ajustar" hidden><label for="posicao">Mova a divisa entre os dois limites</label><input type="range" id="posicao" min="0" max="100" value="50"></div>
+<figcaption aria-live="polite" aria-atomic="true"><div class="numbers"><div>Seu imóvel<strong id="ha">2,41 ha</strong></div><div>Vizinho<strong id="ha-vizinho">2,41 ha</strong></div><div>Em comum<strong id="comum">1,20 ha</strong></div></div>
+<p id="estado">Os dois mapas incluem a faixa amarela. Ela ocupa cerca de metade do imóvel de Seu Raimundo.</p></figcaption>
+<small>Áreas arredondadas. Esta simulação não altera o CAR.</small></figure>
+</div></section>
+<section id="como" class="wrap pad">
+<div class="label"><i></i>Do campo ao atendimento</div>
+<h2>O que fazer <em>em cada etapa?</em></h2>
+<p class="lead">Seu Raimundo conhece cada canto da cerca. O técnico sabe trabalhar com mapas, mas talvez nunca tenha ido àquela propriedade. O Assis ajuda os dois a falar da mesma divisa.</p>
+<div class="columns">
+<article><div class="role">01 &nbsp; Produtor · Assis Campo</div>
+<h3>“Como mostro onde fica a cerca?”</h3>
+<p>No celular, percorra a divisa e registre cada canto, mesmo sem internet. O Assis mostra a precisão e guarda a melhor leitura para você salvar.</p>
+<p>Envie os pontos em um único arquivo. <strong>O técnico já pode começar a análise sem viajar até a propriedade.</strong></p>
+<a class="chapter" data-video="demo" href="demonstracao.mp4#t=10"><span class="play"></span>Ver a coleta · 0:10</a></article>
+<article><div class="role">02 &nbsp; Técnico · Assis Técnico</div>
+<h3>“Qual trecho preciso conferir?”</h3>
+<p>Com o recibo, busque os mapas do CAR e dos vizinhos. O Assis destaca a faixa em comum e ajuda a comparar os pontos do campo, as imagens de vários anos e as medidas da escritura.</p>
+<p><strong>Teste a mudança antes de retificar.</strong> Veja se ela cria uma nova sobreposição com outro imóvel.</p>
+<a class="chapter" data-video="demo" href="demonstracao.mp4#t=70"><span class="play"></span>Ver o atendimento · 1:10</a></article>
+<article><div class="role">03 &nbsp; Produtor e vizinho</div>
+<h3>“Como vamos conferir juntos?”</h3>
+<p>Simule a mesma linha nos dois imóveis. Compare as áreas antes e depois. Compartilhe a proposta para que os vizinhos possam abri-la no Google Earth.</p>
+<p><strong>Os dois veem a mesma divisa</strong> e podem apontar onde ela coincide com a cerca e quais marcos precisam de uma visita.</p>
+<a class="chapter" data-video="demo" href="demonstracao.mp4#t=150"><span class="play"></span>Ver a proposta · 2:30</a></article>
+</div>
+<div class="guia"><div><h3>Por que comparar imagens de anos diferentes?</h3>
+<p>Em testes do Assis, a mesma cerca parecia mudar de posição de um ano para outro. Se cada vizinho desenhar sobre uma imagem diferente, pode ficar uma faixa em comum ou um espaço vazio entre os mapas.</p>
+<p>Por isso, o Assis orienta a conferir o mesmo marco em três anos de imagens e a repetir a coleta em três horários no campo. Quando as referências divergem, o técnico sabe onde investigar.</p></div>
+<a class="btn light" href="demonstracao.mp4" data-video="demo"><span class="play"></span>Ver demonstração <small>2:59</small></a></div>
+</section>
 <section class="wrap pad split faq" id="duvidas">
-<div><div class="label"><i></i>Dúvidas frequentes</div><h2>Antes de ir<br> a campo</h2><p>O Assis está em fase de avaliação. A demonstração usa dados fictícios.</p></div>
+<div><div class="label"><i></i>Dúvidas frequentes</div><h2>Antes de começar</h2><p>O Assis está em fase de avaliação. A demonstração usa dados fictícios.</p></div>
 <div>
 <details><summary>Preciso de internet na propriedade?</summary><p>Não. Com o Assis Campo já instalado, você pode registrar e salvar os marcos sem sinal de internet. A consulta aos mapas públicos e o envio pela internet precisam de conexão.</p></details>
 <details><summary>O celular determina a divisa exata?</summary><p>As coordenadas são aproximadas. Árvores, morros e construções podem interferir. Repita as leituras no mesmo marco e leve as divergências a um profissional habilitado.</p></details>
 <details><summary>O Assis altera o meu CAR?</summary><p>Não. Os desenhos originais são preservados. A simulação ajuda a comparar alternativas e não formaliza um acordo. A retificação é feita no canal oficial. Nunca entregue sua senha gov.br a outra pessoa.</p></details>
 <details><summary>Já posso instalar o Assis?</summary><p>O protótipo está em avaliação e ainda não há instalador público. O Assis Campo funciona no Android. O Assis Técnico combina uma extensão do Chrome e um serviço local para Windows, sem exigir Docker.</p></details>
-<details><summary>Onde posso ler o conteúdo dos vídeos?</summary><p>Leia a <a href="apresentacao.txt">apresentação</a> ou a <a href="demonstracao.txt">demonstração passo a passo</a>. Os vídeos têm legendas, trilha instrumental e narração sintetizada com autorização do autor.</p></details>
+<details><summary>Onde posso ler o conteúdo dos vídeos?</summary><p>Leia a <a href="apresentacao.txt">apresentação</a> ou a <a href="demonstracao.txt">demonstração passo a passo</a>. Os vídeos têm legendas, trilha instrumental e narração com voz sintética original.</p></details>
 </div></section>
 <section class="wrap historia"><div><div class="label"><i></i>InovaCAR · Desafio 1</div><h2>Como construímos o Assis</h2><p>Veja como os testes no campo e no computador mudaram o protótipo. Experimente mover uma divisa e confira o efeito na área.</p></div><a class="btn" href="desenvolvimento.html">Conhecer o desenvolvimento <span aria-hidden="true">→</span></a></section>
 </main>

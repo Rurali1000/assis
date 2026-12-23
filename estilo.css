@@ -97,3 +97,37 @@ figure{padding:18px 10px}.numbers{font-size:12px}figcaption p{font-size:15px}h2{
 .historia .btn{flex:none}
 @media(max-width:950px){.historia{flex-direction:column;align-items:flex-start}.historia .btn{max-width:100%}}
 @media(min-width:901px) and (max-width:1100px){nav{gap:15px;font-size:14px}}
+
+/* Caso guiado de retificação */
+.hero .intro{padding-block:clamp(42px,4vw,70px)}
+.hero h1{font-size:clamp(54px,5.2vw,78px);line-height:1}
+.intro p+p{margin-top:14px}
+.intro strong{color:var(--ink)}
+.hero .actions{gap:20px}
+.hero .more{font-size:15px}
+.tip{border-left:3px solid var(--gold);padding-left:18px;margin:22px 0}
+.tip strong{color:var(--gold)}
+.tip p{margin-top:4px}
+.dark .more{color:var(--gold)}
+#exemplo .switch{max-width:100%}
+#exemplo button{flex:auto;padding:11px 9px;font-size:16px;line-height:1.2}
+#ajustar{text-align:center;font-weight:600;font-size:15px;padding-bottom:12px}
+#posicao{display:block;width:90%;margin:6px auto;accent-color:var(--green);cursor:ew-resize}
+#exemplo small{display:block;margin-top:12px;padding:0;text-align:center}
+#exemplo figcaption p{min-height:100px}
+.lead{font-size:20px;max-width:780px}
+.role,.chapter{font-weight:650;color:var(--green);font-size:16px}
+.chapter{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:20px}
+#como article{display:flex;flex-direction:column;border-top:3px solid var(--green)}
+#como h3{font-size:25px;line-height:1.22;margin:14px 0}
+#como article p+p,.guia p+p{margin-top:12px}
+.guia{display:flex;align-items:center;justify-content:space-between;gap:40px;padding:32px 40px;margin-top:50px;border-radius:22px;background:var(--ink);color:var(--paper)}
+.guia .btn{flex:none;margin-top:0}
+#como .guia h3{color:var(--gold);margin-top:0}
+@media(max-width:1050px){.hero .actions{align-items:flex-start;flex-direction:column}.guia{flex-direction:column;align-items:flex-start;gap:20px}}
+@media(max-width:900px){.hero .intro{padding-bottom:0}.hero .actions{flex-direction:row;align-items:center}.guia{padding:26px}.lead{font-size:18px}.columns{gap:36px}}
+@media(max-width:540px){.hero h1{font-size:12vw}.intro p{font-size:16px}.hero .intro{padding-top:30px}.hero .actions{gap:12px}.hero .more{font-size:14px}#exemplo button{font-size:14px;padding:10px 5px}.guia{padding:20px}.guia .btn{padding:14px;font-size:14px;gap:7px}#exemplo figcaption p{min-height:123px}}
+
+.word{background:linear-gradient(transparent 70%,#ffdb80 70%)}
+@media(min-width:901px) and (max-width:1180px){.art{mask-image:linear-gradient(to right,transparent,#000 32%)}}
+@media(max-width:900px){#exemplo .pad{padding-block:38px}#exemplo .tip{margin-block:15px}#exemplo .split{gap:20px}}
