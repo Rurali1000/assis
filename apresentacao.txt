@@ -1,55 +1,42 @@
-﻿Seu Raimundo conhece cada canto da cerca.
+Assis · A mesma cerca. A mesma linha.
+InovaCAR · Desafio 1
+Narração com voz sintetizada e autorizada. Exemplo fictício.
 
-Mas uma parte da terra aparece também no mapa do vizinho.
+00:00  A mesma cerca. A mesma linha.
+Na roça, Seu Raimundo conhece cada palmo da sua terra. E se ele pudesse levar esse conhecimento direto para o mapa?
 
-Os dois olham para a mesma faixa amarela. Quem precisa corrigir o desenho?
+00:08  Seu Raimundo conhece cada canto
+Ele e o vizinho sabem onde passa a cerca. Mas no mapa, a mesma faixa aparece nos dois imóveis.
 
-Só com o mapa, ainda não dá para saber.
+00:15  O produtor participa da solução
+Com o Assis Campo, o produtor registra os marcos pelo celular. Até onde a internet não chega.
 
-Com o Assis Campo, o próprio produtor percorre a cerca.
+00:23  Da porteira ao atendimento
+Ele desenha as áreas de uso e envia tudo ao técnico. O técnico já pode começar o trabalho sem sair do escritório.
 
-Mesmo sem internet, ele registra os cantos no celular.
+00:30  O atendimento ganha sequência
+No computador, a ficha organiza o atendimento. O Assis guia cada etapa da retificação.
 
-Ele reúne os pontos em um arquivo e leva ao técnico.
+00:37  Quem está perto da divisa?
+Com o número do recibo, o Assis busca os mapas da vizinhança. Assim, podemos prever o impacto de cada mudança.
 
-A primeira análise pode começar sem deslocar a equipe até a propriedade.
+00:45  Uma cerca, várias imagens
+Uma descoberta chamou nossa atenção. De um ano para o outro, a cerca parece mudar de lugar nas imagens.
 
-No computador, o técnico abre a ficha e registra o que precisa conferir.
+00:52  O documento orienta o desenho
+Por isso, reunimos os pontos do campo, as imagens e as medidas da escritura. O cálculo preserva a forma descrita no documento.
 
-O Assis orienta o atendimento, passo a passo.
+01:01  O que muda de cada lado?
+Agora podemos testar a mesma divisa nos dois imóveis. Cada família vê quanto ganha ou perde com a mudança.
 
-Com internet, o técnico busca o mapa do imóvel e os vizinhos próximos.
+01:08  A conversa continua no mapa
+Os dois vizinhos conferem juntos a proposta sobre a imagem. Fica mais fácil conversar olhando para o mesmo desenho.
 
-Até quem está fora da faixa amarela entra na revisão.
+01:16  Feito para a realidade do campo
+O código é aberto e a análise acontece no computador. O produtor escolhe com quem compartilhar os dados.
 
-Ele compara os pontos de campo com imagens e medidas da escritura.
+01:23  Inteligência artificial no Assis
+Na próxima fase, queremos usar inteligência artificial para ler documentos, conversar sobre cada caso e identificar as coberturas do solo.
 
-Uma diferença mostra onde investigar primeiro.
-
-O Assis lê as medidas do documento para o técnico revisar.
-
-Depois confere se o percurso volta ao ponto de partida.
-
-Neste exemplo, metade da área do imóvel verde aparece nos dois desenhos.
-
-E se aceitarmos a linha do vizinho?
-
-A sobreposição some. Mas a área desenhada em verde cai pela metade.
-
-Seu Raimundo tem um bom motivo para parar e conferir.
-
-Cada vizinho pode abrir a mesma proposta no Google Earth.
-
-Os dois conferem a linha antes de discutir qualquer mudança.
-
-Se a dúvida continuar, o profissional pode indicar onde medir novamente.
-
-O Assis preserva os originais e não altera o cadastro.
-
-O código é aberto. A instalação no Windows dispensa o Docker.
-
-Propomos medir tempo, visitas e custo por caso concluído.
-
-Convidamos as equipes de extensão rural a testar o Assis.
-
-Tragam uma divisa difícil. Vamos conferir juntos.
+01:33  Quem conhece a terra participa.
+Com o Assis, quem conhece a terra ajuda a construir o mapa. A mesma cerca. A mesma linha nos dois mapas.

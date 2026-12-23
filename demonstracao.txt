@@ -1,59 +1,39 @@
-﻿Vamos conferir uma divisa com o Assis.
+Assis · Da cerca ao mapa
+InovaCAR · Desafio 1
+Narração com voz sintetizada e autorizada. Exemplo fictício.
 
-Neste exemplo fictício, dois imóveis ocupam a mesma faixa no mapa.
+00:00  Da cerca ao mapa
+Como resolver uma sobreposição no mapa do Cadastro Ambiental Rural? Vamos acompanhar o Seu Raimundo.
 
-No celular, dê um nome ao marco e fique parado.
+00:06  Registre cada marco
+Na cerca, ele espera a precisão melhorar e salva o ponto. No mesmo marco, ele volta de manhã, ao meio-dia e à tarde.
 
-Observe a melhor precisão estimada. Ela pode mudar a cada leitura.
+00:15  Leve os pontos juntos
+De volta à sede, ele exporta todos os pontos. E envia um único arquivo para a equipe técnica.
 
-Aqui a melhor estimativa foi de dois metros. Salve a leitura.
+00:21  Abra o atendimento
+No computador, abrimos a ficha do imóvel. Com o recibo, buscamos também os mapas dos vizinhos.
 
-Repita no mesmo ponto. Árvores e obstáculos podem interferir.
+00:28  Junte os dados do campo
+Vamos corrigir um cadastro existente. Aqui, incluímos as coletas do produtor.
 
-Depois de percorrer a cerca, toque em Exportar todos os pontos.
+00:34  Compare as áreas
+Agora vamos comparar os dois desenhos. Veja o encontro das duas linhas no mapa.
 
-Salve o arquivo e leve uma cópia ao computador.
+00:39  Onde está a diferença?
+A faixa amarela aparece nos dois cadastros. Neste exemplo, ela ocupa metade do imóvel verde.
 
-No Assis Técnico, abra a ficha e escolha quem atende.
+00:46  Localize o trecho
+Em Evidências, identificamos o trecho da cerca. Comparamos os marcos com imagens de três anos diferentes.
 
-Registre apenas o necessário. Nunca peça a senha do produtor.
+00:54  Confira a escritura
+Conferimos as medidas da escritura. O Assis usa os pontos observados para posicionar o perímetro.
 
-Em Importar, indique que vai corrigir um cadastro existente.
+01:01  Teste a linha do vizinho
+Vamos testar a linha do vizinho nos dois mapas. A sobreposição desaparece, mas o imóvel verde perde metade do tamanho.
 
-Selecione os mapas e o arquivo recebido do produtor.
+01:09  Compartilhe a proposta
+O relatório mostra exatamente o que mudou. Agora, exportamos os dois mapas com a mesma linha.
 
-Confira qual desenho representa o imóvel atendido.
-
-Revise os mapas selecionados e clique em Comparar as áreas.
-
-O amarelo mostra onde os desenhos coincidem.
-
-Aqui, a faixa ocupa metade do imóvel verde. Vale investigar.
-
-Em Evidências, descreva o trecho da cerca que precisa de conferência.
-
-Indique quais marcos foram observados e a fonte de cada medida.
-
-No Ajustamento, confira as direções e distâncias lidas da escritura.
-
-Veja se o último trecho volta ao ponto inicial.
-
-No Plano de atendimento, escolha simular a mesma divisa nos dois imóveis.
-
-Neste teste, vamos usar o limite atual do vizinho.
-
-Agora os mapas só se tocam na linha vermelha.
-
-A área verde caiu pela metade. Confira os marcos antes de aceitar.
-
-Baixe o relatório e confira a diferença em cada imóvel.
-
-Aqui faltam os outros vizinhos. Ainda não sabemos o impacto sobre eles.
-
-Baixe os dois arquivos e abra cada um no Google Earth.
-
-Compare a divisa proposta com os marcos visíveis nas imagens.
-
-Registre as dúvidas e salve o atendimento antes de fechar.
-
-Se os marcos divergirem, procure apoio técnico. O cadastro segue intacto.
+01:16  Uma linha para os dois
+Os dois podem comparar a linha amarela com a cerca no terreno. Assim começa uma boa conversa sobre a divisa.

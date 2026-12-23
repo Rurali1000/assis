@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fbf9ef">
+<title>Como construímos o Assis • InovaCAR</title>
+<meta name="description" content="Conheça o desenvolvimento do Assis para o Desafio 1 do InovaCAR. Veja como testes de campo, geometria e atendimento técnico orientaram as decisões do protótipo.">
+<link rel="icon" href="assis.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="desenvolvimento.css">
+</head>
+<body id="inicio">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="wrap bar">
+<a class="brand" href="index.html"><img src="assis.svg" width="43" height="43" alt="">Assis</a>
+<nav aria-label="Nesta página"><a href="#componentes">Componentes</a><a href="#testes">Testes</a><a href="#piloto">Próxima etapa</a></nav>
+<a class="btn top" href="index.html">Voltar ao Assis</a>
+</div></header>
+<main id="conteudo">
+<section class="wrap abertura">
+<div>
+<div class="label"><i></i>InovaCAR · Desafio 1</div>
+<h1>Como construímos <em>o&nbsp;Assis</em></h1>
+<p>O produtor conhece a cerca. O técnico precisa localizar essa mesma linha no mapa. Para corrigir o Cadastro Ambiental Rural (CAR), os dois precisam entender o que muda quando a divisa se move.</p>
+<p>Um teste revelou o problema. Ao aceitar uma única divisa, o protótipo sugeriu <strong>4,0857 ha</strong> para uma propriedade cuja escritura indicava <strong>4 ha</strong>. O cálculo estendia um lado e alterava a forma do imóvel.</p>
+<p>Separamos o recorte do mapa do reposicionamento da escritura. Agora é possível comparar alternativas, conferir as medidas e verificar os efeitos sobre os vizinhos.</p>
+<a class="more" href="#testes">Ver o que os testes mudaram <span aria-hidden="true">↓</span></a>
+</div>
+<div class="ensaio">
+<h2>Uma divisa, dois resultados</h2>
+<p>Experimente deslocar o limite sul em 8 m. Este exemplo fictício usa um terreno de 250 × 160 m.</p>
+<fieldset>
+<legend>O que deseja mover?</legend>
+<input id="lado" type="radio" name="plano" checked><label for="lado">Só o lado sul</label>
+<input id="todo" type="radio" name="plano"><label for="todo">Todo o imóvel</label>
+<div class="desenho">
+<svg viewBox="0 0 440 283" aria-hidden="true">
+<defs>
+<pattern id="quadra" width="25" height="25" patternUnits="userSpaceOnUse"><path fill="none" stroke="#fff" opacity=".1" d="M25 0H0V25"/></pattern>
+<pattern id="faixa" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 6L6 0M5 7L7 5" stroke="#ffcf55" stroke-width="3"/></pattern>
+</defs>
+<rect width="440" height="283" fill="url(#quadra)"/>
+<g fill="none" stroke="#85c3a9" opacity=".55"><path d="M0 118L35 113 67 65H95V0M0 210L64 205 95 232V283M345 0V65L440 92M345 232L440 210M366 228L385 283M95 232H345"/><path d="M0 240Q22 224 49 240T105 254Q165 250 201 263T294 246L326 234Q376 215 440 262" stroke-width="2"/></g>
+<g fill="#f8faf4" font-family="Segoe UI, sans-serif" font-size="15" text-anchor="middle">
+<text x="220" y="41">250 m</text><text x="395" y="35">N</text><path d="M395 41l-6 18 6-4 6 4Z" fill="#ffcf55"/>
+<text class="estica" x="389" y="151">168 m</text><text class="translada" x="389" y="151">160 m</text>
+<text x="220" y="267">Sul</text></g>
+<rect x="95" y="224" width="250" height="8" fill="url(#faixa)"/>
+<rect class="translada" x="95" y="64" width="250" height="8" fill="url(#faixa)"/>
+<rect x="95" y="64" width="250" height="160" fill="#82cb92" fill-opacity=".19"/>
+<g stroke="#ffcf55" stroke-width="3" fill="none"><path d="M95 72V232H345V72"/><path class="estica" d="M95 72V64H345V72"/><path class="translada" d="M95 72H345"/></g>
+<rect x="95" y="64" width="250" height="160" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="6 5"/>
+<g fill="#ffcf55" stroke="#103e35" stroke-width="2"><g class="muda"><circle cx="95" cy="64" r="5"/><circle cx="345" cy="64" r="5"/></g><circle cx="95" cy="232" r="5"/><circle cx="345" cy="232" r="5"/></g>
+<g fill="white" text-anchor="middle" font-family="Georgia,serif" font-size="36"><text class="estica" x="220" y="158">4,20 ha</text><text class="translada" x="220" y="158">4,00 ha</text></g>
+</svg>
+<div class="chave">Original <span>Proposta</span></div>
+</div>
+<div aria-live="polite" class="resultado">
+<p class="estica"><strong>+2.000 m²</strong> A frente sul avança e o limite norte fica onde estava. A área aumenta.</p>
+<p class="translada"><strong>Mesma área</strong> Todos os cantos avançam 8 m ao sul. As medidas são preservadas.</p>
+</div>
+</fieldset>
+</div>
+</section>
+<section id="componentes" class="fundo"><div class="wrap bloco">
+<div class="label"><i></i>Capacidade para o desenvolvimento da solução</div>
+<h2>Do Android ao mapa do vizinho</h2>
+<p class="resumo">O responsável pelo projeto também é produtor rural. Ele testou o Assis no próprio imóvel, conferiu as propostas no Google Earth e apontou divergências. Esses relatos orientaram as mudanças no aplicativo, na extensão e no cálculo das divisas.</p>
+<div class="etapas">
+<article><span>01 &nbsp; / &nbsp; Campo</span><h3>Coleta sem internet</h3><p>O Assis Campo registra marcos, linhas e áreas no Android. O produtor salva o levantamento no aparelho e leva um arquivo ao atendimento. A coleta foi testada em um Infinix com Android 13.</p></article>
+<article><span>02 &nbsp; / &nbsp; Atendimento</span><h3>Conferência no Chrome</h3><p>A extensão reúne a ficha, a leitura de escrituras digitalizadas e os mapas. Por solicitação do usuário, o serviço local consulta os perímetros públicos via WFS. Incluir vizinhos próximos ajuda a detectar novos conflitos.</p></article>
+<article><span>03 &nbsp; / &nbsp; Geometria</span><h3>Uma linha para os dois</h3><p>Python, NumPy e PostGIS apoiam o ajuste por mínimos quadrados e a comparação das áreas. Os vizinhos podem abrir a proposta comum em KML no Google Earth. Cada pessoa decide o que compartilhar.</p></article>
+</div>
+<div class="actions"><a class="btn" href="demonstracao.mp4"><span class="play"></span>Ver o protótipo · 1min24s</a><a href="demonstracao.txt">Ler a demonstração</a><a href="index.html#exemplo">Simular uma divisa compartilhada</a></div>
+</div></section>
+<section class="wrap bloco historico" id="testes">
+<div><div class="label"><i></i>7 a 23 de dezembro de 2026</div>
+<h2>O que mudou depois dos testes</h2>
+<p>O desenvolvimento teve 63 registros de alteração no Git. A cada etapa, o projeto documentou decisões, resultados e pendências para revisão do responsável. Três episódios mostram como esse processo funcionou.</p></div>
+<ol>
+<li><time datetime="2026-12-08">7 e 8 dez</time><h3>Uma boa leitura podia esconder uma posição ruim</h3><p>Em ambiente coberto, duas coletas no mesmo local ficaram a até 20,40 m uma da outra. Separamos a melhor leitura do total da sessão e preservamos o rascunho. No novo teste, foi possível bloquear a tela e retomar a coleta após 55 leituras.</p></li>
+<li><time datetime="2026-12-10">10 dez</time><h3>O aviso de sucesso não bastava</h3><p>Ao tentar exportar 15 coletas, o usuário encontrou uma falha no nome aceito pelo Android. Depois, uma cópia apareceu com zero bytes. Corrigimos a validação do nome e incluímos a conferência do conteúdo gravado antes da mensagem de sucesso.</p></li>
+<li><time datetime="2026-12-18">18 dez</time><h3>A instalação afastava possíveis usuários</h3><p>A instalação do Docker impediu o teste em um computador antigo. Empacotamos o serviço e o banco local em uma edição para Windows x64. O executável foi testado no Windows 10 Pro 22H2. A extensão ainda precisa ser ativada no Chrome.</p></li>
+</ol>
+</section>
+<section class="dark" id="piloto"><div class="wrap bloco">
+<div class="label"><i></i>Maturidade e acompanhamento</div>
+<h2>O que já foi verificado</h2>
+<div class="balanco">
+<div><h3>Entrega local · 19 dez</h3><p>O gestor aprovou a R3 com ressalvas. Na revisão congelada de 17 de dezembro, passaram 95 testes da extensão, 15 do aplicativo e 81 do serviço local. A demonstração usa dados fictícios.</p></div>
+<div><h3>Evolução · 23 dez</h3><p>A extensão chegou a 125 testes aprovados. O diagnóstico usa a transformação de Helmert para comparar deslocamento, giro e escala entre imagens de anos diferentes. Essa análise investiga divergências sem alterar a escritura.</p></div>
+<div><h3>Próximo piloto</h3><p>Medir tempo, erros e pedidos de ajuda sem intervenção do autor. Comparar as estimativas com pontos independentes de campo e concluir o teste autenticado do SICAR após a atualização no SNCR.</p></div>
+</div>
+<p class="limite">O Assis apoia a análise. Não certifica divisas nem transmite a retificação. O teste de campo completo com três visitas e três anos de imagens ainda precisa ser concluído.</p>
+</div></section>
+<section class="wrap fontes" aria-label="Referências">
+<p>Resumo de <cite>Assis — Da cerca ao mapa compartilhado</cite>, histórico de desenvolvimento de 7 a 23/12/2026.</p>
+<a href="https://desafios.enap.gov.br/docs/923/InovaCAR___Manual_do_Participante_v3.pdf#page=5">InovaCAR · Manual do Participante, critério 2, p. 5</a>
+</section>
+</main>
+<footer><div class="wrap"><a class="brand" href="index.html"><img src="assis.svg" width="37" height="37" alt="">Assis</a><p>Projeto independente de apoio à retificação do CAR.</p><a href="#inicio">Voltar ao topo ↑</a></div></footer>
+</body></html>
